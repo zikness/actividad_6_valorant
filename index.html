@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VALORANT – Actividad N°6</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark" id="mainNav">
+    <div class="container">
+
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="resources/valorant_logo.png" alt="VALORANT Logo" class="nav-logo" />
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarContent"
+        aria-controls="navbarContent"
+        aria-expanded="false"
+        aria-label="Abrir menú"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Agentes</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Mapas</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Esports</a>
+          </li>
+        </ul>
+
+        <form class="d-flex" role="search">
+          <div class="input-group">
+            <input
+              class="form-control search-input"
+              type="search"
+              placeholder="Buscar…"
+              aria-label="Buscar"
+            />
+            <button class="btn btn-search" type="submit">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero-strip">
+    <div class="container">
+      <p class="hero-tag">VALORANT · Riot Games · FPS Táctico · Free to Play</p>
+    </div>
+  </div>
+
+  <main class="container my-5">
+    <div class="row g-4">
+
+      <section class="col-md-8" aria-label="Sección Principal">
+
+        <header class="section-header mb-4">
+          <span class="section-label">Todo sobre el juego</span>
+          <h1 class="section-title">VALORANT: El FPS Táctico de Riot Games</h1>
+        </header>
+
+        <article class="content-card mb-4 d-flex gap-3 align-items-start">
+          <div class="card-thumb flex-shrink-0">
+            <div class="thumb-placeholder">
+              <i class="bi bi-controller"></i>
+            </div>
+          </div>
+          <div>
+            <h2 class="card-heading">¿Qué es VALORANT?</h2>
+            <p class="card-text">
+              VALORANT es un videojuego de disparos táctico en primera persona (FPS) desarrollado y publicado por Riot Games, disponible de forma gratuita para PC. Lanzado oficialmente en junio de 2020, el juego enfrenta a dos equipos de cinco jugadores en partidas donde el objetivo principal es plantar o desactivar una bomba llamada "Spike". Cada jugador elige un personaje único llamado Agente, que posee habilidades especiales propias. VALORANT combina la precisión milimétrica del disparo clásico con elementos de habilidades estratégicas, creando una experiencia competitiva profunda que mezcla lo mejor de géneros como Counter-Strike y Overwatch.
+            </p>
+          </div>
+        </article>
+
+        <article class="content-card mb-4 d-flex gap-3 align-items-start">
+          <div class="card-thumb flex-shrink-0">
+            <div class="thumb-placeholder">
+              <i class="bi bi-clock-history"></i>
+            </div>
+          </div>
+          <div>
+            <h2 class="card-heading">Historia de VALORANT</h2>
+            <p class="card-text">
+              VALORANT comenzó su desarrollo en 2014 bajo el nombre en clave "Project A", aunque no fue revelado públicamente hasta octubre de 2019. Tras una fase de beta cerrada en abril de 2020 que generó un enorme interés global en plataformas de streaming, el juego fue lanzado oficialmente el 2 de junio de 2020. Desde su debut, Riot Games ha expandido constantemente el juego con nuevos Agentes, mapas y modos de juego. En 2021 introdujo el modo Deathmatch y el competitivo por rangos, consolidándose como uno de los FPS más jugados del mundo. La escena de esports de VALORANT creció velozmente con el VCT (VALORANT Champions Tour), su circuito competitivo oficial que culmina cada año en el torneo mundial Champions.
+            </p>
+          </div>
+        </article>
+
+        <article class="content-card mb-4 d-flex gap-3 align-items-start">
+          <div class="card-thumb flex-shrink-0">
+            <div class="thumb-placeholder">
+              <i class="bi bi-currency-dollar"></i>
+            </div>
+          </div>
+          <div>
+            <h2 class="card-heading">Monetización: Skins y Battle Pass</h2>
+            <p class="card-text">
+              Aunque VALORANT es completamente gratuito, su modelo de negocio se basa en la venta de cosméticos opcionales que no afectan el rendimiento en partida. El principal motor económico son las skins de armas, disponibles en colecciones temáticas de alta calidad visual como Elderflame, Reaver o Prime, que pueden adquirirse con Valorant Points (VP), la moneda de pago del juego. Además, cada dos meses se lanza un nuevo Pase de Batalla (Battle Pass), que por un costo reducido permite desbloquear sprays, tarjetas de jugador, títulos y skins mediante el progreso de misiones. Este sistema mantiene el juego accesible para todos mientras ofrece contenido exclusivo a quienes deseen personalizar su experiencia.
+            </p>
+          </div>
+        </article>
+
+        <figure class="multimedia-block mb-4">
+          <div class="multimedia-placeholder d-flex flex-column align-items-center justify-content-center">
+            <i class="bi bi-crosshair display-4 mb-2"></i>
+            <figcaption class="multimedia-label">Mapa: Ascent – Venecia, Italia</figcaption>
+            <small class="text-muted">Uno de los mapas icónicos de VALORANT</small>
+          </div>
+        </figure>
+
+        <div class="list-block mb-4">
+          <h3 class="list-block__title">
+            <i class="bi bi-list-ul me-2"></i>Roles de Agentes en VALORANT
+          </h3>
+          <ul class="custom-list">
+            <li class="custom-list__item">
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Duelista – Agentes ofensivos diseñados para entrar primero y crear espacios: Jett, Reyna, Neon, Iso.
+            </li>
+            <li class="custom-list__item">
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Iniciador – Agentes de apoyo que revelan al enemigo y preparan la entrada: Sova, Fade, KAY/O, Gekko.
+            </li>
+            <li class="custom-list__item">
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Controlador – Agentes que bloquean líneas de visión con humos y controlan zonas: Omen, Astra, Viper, Brimstone.
+            </li>
+            <li class="custom-list__item">
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Centinela – Agentes defensivos que aseguran flancos y resucitan aliados: Sage, Cypher, Killjoy, Chamber.
+            </li>
+          </ul>
+        </div>
+
+      </section>
+
+      <aside class="col-md-4" aria-label="Barra Lateral">
+
+        <!-- Widget 1 -->
+        <div class="widget mb-4">
+          <h4 class="widget__title">Agentes</h4>
+          <div class="widget__body d-flex gap-3 align-items-start">
+            <div class="widget-thumb flex-shrink-0">
+              <i class="bi bi-person-fill-gear"></i>
+            </div>
+            <div>
+              <p class="widget__text mb-0">
+                Los Agentes son los personajes jugables de VALORANT. Cada uno proviene de distintas partes del mundo y posee 4 habilidades únicas: dos de compra, una de firma y una definitiva. Actualmente existen más de 20 agentes divididos en cuatro roles: Duelista, Iniciador, Controlador y Centinela.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="widget mb-4">
+          <h4 class="widget__title">Riot Games</h4>
+          <div class="widget__body d-flex gap-3 align-items-start">
+            <div class="widget-thumb flex-shrink-0">
+              <i class="bi bi-building-fill"></i>
+            </div>
+            <div>
+              <p class="widget__text mb-0">
+                Riot Games es una empresa estadounidense de videojuegos fundada en 2006 en Los Ángeles, California. Conocida mundialmente por League of Legends, también desarrolla VALORANT, Teamfight Tactics, Legends of Runeterra y Wild Rift. Desde 2015 es propiedad de Tencent y cuenta con más de 3.000 empleados en todo el mundo.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="widget mb-4">
+          <h4 class="widget__title">Categorías</h4>
+          <ul class="category-list list-unstyled mb-0">
+            <li class="category-list__item">
+              <a href="#" class="category-link">
+                <span>Agentes</span>
+                <span class="badge-count">25</span>
+              </a>
+            </li>
+            <li class="category-list__item">
+              <a href="#" class="category-link">
+                <span>Mapas</span>
+                <span class="badge-count">11</span>
+              </a>
+            </li>
+            <li class="category-list__item">
+              <a href="#" class="category-link">
+                <span>Armas</span>
+                <span class="badge-count">18</span>
+              </a>
+            </li>
+            <li class="category-list__item">
+              <a href="#" class="category-link">
+                <span>Esports</span>
+                <span class="badge-count">9</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="cta-block mb-4">
+          <div class="cta-block__icon mb-3">
+            <i class="bi bi-trophy-fill"></i>
+          </div>
+          <h4 class="cta-block__title">¡Comienza a jugar gratis!</h4>
+          <p class="cta-block__text">
+            VALORANT es 100% gratuito. Descárgalo ahora, elige tu primer Agente y sube en el ranking competitivo.
+          </p>
+          <a href="https://playvalorant.com" target="_blank" class="btn btn-cta w-100">
+            Jugar VALORANT <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+
+        <div class="widget mb-4">
+          <h4 class="widget__title">Entradas Recientes</h4>
+          <ul class="recent-list list-unstyled mb-0">
+            <li class="recent-list__item">
+              <a href="#" class="recent-link">
+                <span class="recent-link__date">01 May 2026</span>
+                <span class="recent-link__title">Nuevo Agente: todo lo que sabemos del próximo lanzamiento del Episodio 9</span>
+              </a>
+            </li>
+            <li class="recent-list__item">
+              <a href="#" class="recent-link">
+                <span class="recent-link__date">24 Abr 2026</span>
+                <span class="recent-link__title">VCT Champions 2026: equipos clasificados y formato del torneo mundial</span>
+              </a>
+            </li>
+            <li class="recent-list__item">
+              <a href="#" class="recent-link">
+                <span class="recent-link__date">15 Abr 2026</span>
+                <span class="recent-link__title">Colección de skins "Spectrum" regresa al Armory de VALORANT</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </aside>
+
+    </div>
+  </main>
+
+  <footer id="mainFooter">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-4 text-center text-md-start">
+          <div class="footer-brand d-flex align-items-center gap-2 justify-content-center justify-content-md-start">
+            <img src="resources/valorant_logo.png" alt="VALORANT Logo" class="footer-logo" />
+          </div>
+        </div>
+        <div class="col-md-4 text-center">
+          <p class="footer-copy mb-0">
+            &copy; 2026 VALORANT · Riot Games · Todos los derechos reservados
+          </p>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <p class="footer-author mb-0">
+            Desarrollado por <span class="author-highlight">Estudiante</span> · Actividad N°6 · VALORANT Fan Page
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
